@@ -13,6 +13,9 @@ export function SiteHeader() {
           </span>
         </Link>
         <nav className="flex items-center gap-4 text-sm text-muted-foreground">
+          <Link href="/audits" className="hover:text-foreground transition-colors">
+            Audits
+          </Link>
           <a href="/api/v1/openapi.json" className="hover:text-foreground transition-colors">
             API
           </a>

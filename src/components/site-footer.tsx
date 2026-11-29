@@ -9,6 +9,9 @@ export function SiteFooter() {
           <span className="text-foreground">Kaimo</span>
         </p>
         <div className="flex flex-wrap gap-4">
+          <Link href="/audits" className="hover:text-foreground transition-colors">
+            Brand Audits
+          </Link>
           <Link
             href="/methodology"
             className="hover:text-foreground transition-colors"

@@ -8,6 +8,8 @@ const BODY = `# Prospect Stars
 
 Website: /
 Human form: / (fill the form on the homepage)
+Brand audits: /audits
+Audit #1 (Simple Analytics): /audits/simple-analytics
 Methodology: /methodology
 OpenAPI: /api/v1/openapi.json
 Health: /api/v1/health

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ScoreForm } from "@/components/score-form";
 
 export default function HomePage() {
@@ -15,6 +16,14 @@ export default function HomePage() {
         <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
           Known limit: we cannot yet reliably separate ~$1k/year from ~$100k/year. When the
           revenue interval spans three tiers, we say so and recommend a cheap test.
+        </p>
+        <p className="mt-3 text-sm">
+          <Link
+            href="/audits/simple-analytics"
+            className="font-medium text-ink underline decoration-star/70 underline-offset-4 hover:text-star transition-colors"
+          >
+            Read Brand Audit #1: Simple Analytics (4.0★) →
+          </Link>
         </p>
       </section>
 
